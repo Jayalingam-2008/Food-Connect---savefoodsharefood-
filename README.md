@@ -28,7 +28,7 @@ After the main Food Connect database setup is already complete, run `supabase_v2
 
 In Supabase Dashboard → Authentication → URL Configuration, add the exact Netlify site URL, for example:
 
-`https://YOUR-SITE.netlify.app/`
+`https://savefoodsharefood.netlify.app/`
 
 The same site URL is used by confirmation and password-reset links.
 
